@@ -1,0 +1,68 @@
+
+> skillos-ai@0.1.0 test
+> node --test tests/*.test.js
+
+TAP version 13
+# Subtest: YouTube watch, short, embed, live URLs
+ok 1 - YouTube watch, short, embed, live URLs
+  ---
+  duration_ms: 2.887327
+  type: 'test'
+  ...
+# Subtest: rejects malicious host and invalid video
+ok 2 - rejects malicious host and invalid video
+  ---
+  duration_ms: 0.446983
+  type: 'test'
+  ...
+# Subtest: timestamp parsing, numbering and computed end
+ok 3 - timestamp parsing, numbering and computed end
+  ---
+  duration_ms: 1.214789
+  type: 'test'
+  ...
+# Subtest: rejects malformed, duplicate and decreasing timestamps
+ok 4 - rejects malformed, duplicate and decreasing timestamps
+  ---
+  duration_ms: 0.362546
+  type: 'test'
+  ...
+# Subtest: AI grouping preserves source timestamp and order
+ok 5 - AI grouping preserves source timestamp and order
+  ---
+  duration_ms: 0.375705
+  type: 'test'
+  ...
+# Subtest: four milestones required
+ok 6 - four milestones required
+  ---
+  duration_ms: 0.224508
+  type: 'test'
+  ...
+# Subtest: deterministic objective grading
+ok 7 - deterministic objective grading
+  ---
+  duration_ms: 0.324989
+  type: 'test'
+  ...
+# Subtest: India local date rollover and revision date
+ok 8 - India local date rollover and revision date
+  ---
+  duration_ms: 17.530205
+  type: 'test'
+  ...
+# Subtest: streak counts qualifying sessions and unique dates
+ok 9 - streak counts qualifying sessions and unique dates
+  ---
+  duration_ms: 0.617219
+  type: 'test'
+  ...
+1..9
+# tests 9
+# suites 0
+# pass 9
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 108.901253
